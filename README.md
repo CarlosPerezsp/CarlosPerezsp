@@ -31,7 +31,7 @@
 ## 📊 Estadísticas de GitHub
 
 <p align="center">
-  <a href="https://github.com/CarlosPerezsp#js-contribution-activity-description"><img src="https://img.shields.io/badge/Calendario%20de%20contribuciones-00F5FF?style=for-the-badge&amp;logo=github&amp;logoColor=07111F" alt="Ver calendario de contribuciones en GitHub"></a><br><br>
+  <a href="https://github.com/CarlosPerezsp#contribution-activity"><img src="https://img.shields.io/badge/Calendario%20de%20contribuciones-00F5FF?style=for-the-badge&amp;logo=github&amp;logoColor=07111F" alt="Ver calendario de contribuciones en GitHub"></a><br><br>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CarlosPerezsp&amp;layout=compact&amp;theme=tokyonight&amp;locale=es" alt="Lenguajes más usados en repositorios públicos" width="300">
 </p>
 
