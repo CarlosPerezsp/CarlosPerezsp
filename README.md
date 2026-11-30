@@ -1,33 +1,44 @@
-<h1 align="center">Hola, soy Carlos Pérez</h1>
+<h1 align="center">Hola, soy Carlos Pérez 👋</h1>
+<p align="center"><strong>Soporte IT · Telefonía IP · Ciberseguridad</strong><br>🇬🇹 Guatemala</p>
 
-<p align="center"><strong>Soporte IT · Telefonía IP · Ciberseguridad</strong><br>Guatemala</p>
+<p align="center">
+  <a href="https://www.io.gt/"><img src="https://www.io.gt/images/logo.png" alt="IO.GT" width="110"></a><br>
+  <strong>Soporte IT y operaciones en IO.GT</strong>
+</p>
 
-Trabajo en soporte IT y operaciones. Atiendo incidencias de usuarios, redes y telefonía IP, y documento los pasos de diagnóstico para facilitar el seguimiento. Me interesa aplicar la ciberseguridad y la automatización a la operación diaria.
+## 🛠️ Tecnologías
 
-## Experiencia profesional
+**Infraestructura y DevOps**
 
-<a href="https://www.io.gt/"><img src="https://www.io.gt/images/logo.png" alt="IO.GT" width="120"></a>
+![Linux, Docker, Git, GitHub Actions y Google Cloud](https://skillicons.dev/icons?i=linux,docker,git,githubactions,gcp)
 
-**Soporte IT y operaciones en IO.GT**
+**Desarrollo y datos**
 
-- Configuro y doy soporte a centrales telefónicas en la nube con NexoPBX. Trabajo con troncales SIP, extensiones, menús IVR y rutas de llamadas.
-- Diagnostico incidencias de audio, llamadas entrantes y salientes, desvíos y grabaciones. Reproduzco los casos reportados y valido los ajustes con llamadas de prueba.
-- Atiendo incidencias de equipos Windows, correo corporativo, conectividad y acceso remoto. También doy soporte a operaciones de centros de llamadas con VICIdial.
+![Python, JavaScript, FastAPI, React y PostgreSQL](https://skillicons.dev/icons?i=python,js,fastapi,react,postgres)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-B91C1C?style=for-the-badge)
 
-## Formación académica
+**Redes y telefonía IP**
 
-- **Licenciatura en Ingeniería en Sistemas** · Pensum cerrado.
-- **Maestría en Ciberseguridad** · Universidad Mariano Gálvez de Guatemala (UMG), en curso.
+![NexoPBX](https://img.shields.io/badge/NexoPBX-1D4ED8?style=for-the-badge)
+![SIP](https://img.shields.io/badge/SIP-0F766E?style=for-the-badge)
+![WireGuard](https://img.shields.io/badge/WireGuard-881337?style=for-the-badge&logo=wireguard&logoColor=white)
+![VICIdial](https://img.shields.io/badge/VICIdial-6D28D9?style=for-the-badge)
+![3CX](https://img.shields.io/badge/3CX-0369A1?style=for-the-badge)
+![Issabel](https://img.shields.io/badge/Issabel-A21CAF?style=for-the-badge)
 
-## Proyectos destacados
+## 📊 Estadísticas de GitHub
 
-| Proyecto | Qué trabajé |
-| --- | --- |
-| Laboratorio académico de SGSI | Configuré conectividad híbrida con WireGuard y acceso administrativo mediante IAP en Google Cloud. Participé en una simulación de recuperación de PostgreSQL desde un respaldo en Cloud Storage y en la documentación de evidencias. |
-| Aplicación interna de gestión de cobros | Colaboré en mejoras de validación de formularios, filtros y reportes en una aplicación con FastAPI, React y SQL Server. |
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=CarlosPerezsp&amp;show_icons=true&amp;theme=tokyonight&amp;locale=es" alt="Estadísticas de GitHub" width="48%">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CarlosPerezsp&amp;layout=compact&amp;theme=tokyonight&amp;locale=es" alt="Lenguajes más usados en repositorios públicos" width="40%">
+</p>
 
-## Tecnologías
+## 📂 Proyectos
 
-- **Infraestructura y operación:** Windows, Linux, Docker, Git, GitHub Actions y Google Cloud.
-- **Redes y telefonía:** SIP, WireGuard, NexoPBX, 3CX, Issabel y VICIdial.
-- **Desarrollo y datos:** Python, JavaScript, FastAPI, React, PostgreSQL y SQL Server.
+- Laboratorio académico de SGSI
+- Aplicación interna de gestión de cobros
+
+## 🎓 Formación
+
+- **Licenciatura en Ingeniería en Sistemas** · Pensum cerrado
+- **Maestría en Ciberseguridad** · UMG, en curso
