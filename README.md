@@ -1,10 +1,12 @@
 <h1 align="center">Hola, soy Carlos Pérez 👋</h1>
-<p align="center"><strong>Soporte IT · Telefonía IP · Ciberseguridad</strong><br>🇬🇹 Guatemala</p>
+<p align="center">🇬🇹 Guatemala</p>
 
 <p align="center">
   <a href="https://www.io.gt/"><img src="https://www.io.gt/images/logo.png" alt="IO.GT" width="110"></a><br>
   <strong>Soporte IT y operaciones en IO.GT</strong>
 </p>
+
+<p align="center"><img src="https://img.shields.io/badge/Soporte%20IT-00F5FF?style=for-the-badge&amp;logo=linux&amp;logoColor=07111F" alt="Soporte IT"> <img src="https://img.shields.io/badge/Telefon%C3%ADa%20IP-B967FF?style=for-the-badge&amp;logo=asterisk&amp;logoColor=07111F" alt="Telefonía IP"> <img src="https://img.shields.io/badge/Ciberseguridad-39FF88?style=for-the-badge&amp;logo=wireguard&amp;logoColor=07111F" alt="Ciberseguridad"></p>
 
 ## 🛠️ Tecnologías
 
@@ -29,8 +31,8 @@
 ## 📊 Estadísticas de GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=CarlosPerezsp&amp;show_icons=true&amp;theme=tokyonight&amp;locale=es" alt="Estadísticas de GitHub" width="48%">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CarlosPerezsp&amp;layout=compact&amp;theme=tokyonight&amp;locale=es" alt="Lenguajes más usados en repositorios públicos" width="40%">
+  <a href="https://github.com/CarlosPerezsp#js-contribution-activity-description"><img src="https://img.shields.io/badge/Calendario%20de%20contribuciones-00F5FF?style=for-the-badge&amp;logo=github&amp;logoColor=07111F" alt="Ver calendario de contribuciones en GitHub"></a><br><br>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CarlosPerezsp&amp;layout=compact&amp;theme=tokyonight&amp;locale=es" alt="Lenguajes más usados en repositorios públicos" width="300">
 </p>
 
 ## 📂 Proyectos
